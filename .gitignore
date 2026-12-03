@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.key
+*.pem
+id_rsa
+id_ed25519
+.ssh/
+.DS_Store
